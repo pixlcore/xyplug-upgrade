@@ -1,0 +1,69 @@
+{
+	"type": "xypdf",
+	"description": "xyOps Portable Data Object",
+	"version": "1.0",
+	"xyops": "1.0.44",
+	"items": [
+		{
+			"type": "plugin",
+			"data": {
+				"id": "pmupgpgx0065xdylf2",
+				"title": "Auto Upgrade",
+				"enabled": true,
+				"type": "event",
+				"command": "npx -y @pixlcore/xyplug-upgrade@1.0.0",
+				"script": "",
+				"kill": "all",
+				"runner": false,
+				"notes": "Automatically send notifications for available xyOps / xySat upgrades, and optionally perform the upgrades too.",
+				"icon": "progress-upload",
+				"params": [
+					{
+						"id": "check_conductors",
+						"title": "Check Conductor Versions",
+						"type": "checkbox",
+						"value": true,
+						"caption": "Check the xyOps version on all conductor servers."
+					},
+					{
+						"id": "check_servers",
+						"title": "Check Server Versions",
+						"type": "checkbox",
+						"value": true,
+						"caption": "Check the xySat version on all worker servers."
+					},
+					{
+						"id": "send_email",
+						"title": "Send Email",
+						"type": "checkbox",
+						"value": true,
+						"caption": "Send email containing information about all outdated servers (requires `send_emails` privilege)."
+					},
+					{
+						"id": "do_upgrade",
+						"title": "Perform Upgrades",
+						"type": "checkbox",
+						"value": false,
+						"caption": "Actually perform a full upgrade of all outdated servers to the latest stable release (requires `admin` privilege)."
+					},
+					{
+						"id": "email_addrs",
+						"title": "Email Addresses",
+						"type": "text",
+						"value": "",
+						"caption": "Send email to these specific addresses (comma-separated).",
+						"required": false
+					},
+					{
+						"id": "stagger",
+						"title": "Stagger Upgrades (sec)",
+						"type": "text",
+						"variant": "number",
+						"value": 60,
+						"caption": "How long to stagger upgrade requests (delay between in seconds)."
+					}
+				]
+			}
+		}
+	]
+}
