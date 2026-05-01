@@ -3,11 +3,11 @@
 
 Automatically check for available xyOps and xySat upgrades, generate a job report, optionally send an email notification, and optionally queue background upgrades using the built-in xyOps admin APIs.
 
-This is a [xyOps](https://xyops.io) Event Plugin packaged as a pure Node.js / `npx` marketplace plugin.  It is designed to be scheduled nightly or weekly so your cluster stays current without manual version checking.
+This is a [xyOps](https://xyops.io) Event Plugin packaged as a pure Node.js marketplace plugin.  It is designed to be scheduled nightly or weekly so your cluster stays current without manual version checking.
 
 ## Features
 
-- Pure Node.js / `npx` plugin.
+- Pure Node.js plugin with no dependencies.
 - Checks for available upgrades for conductor servers and/or worker servers.
 - Generates a Markdown upgrade report in the job output.
 - Can send email notifications when upgrades are available.
@@ -17,7 +17,6 @@ This is a [xyOps](https://xyops.io) Event Plugin packaged as a pure Node.js / `n
 
 ## Requirements
 
-- `npx` (this comes pre-installed with xyOps and xySat)
 - Network access from the job runner to your xyOps primary conductor
 - A valid xyOps API key stored in a Secret Vault as `XYOPS_API_KEY`
 - xyOps must not be running in Air-Gapped Mode
